@@ -135,7 +135,7 @@ Click **OK** — this is required for the app to function. You can manage these 
 ## Requirements
 
 - macOS 10.15+
-- Python 3.9+
+- Python 3.10+
 
 ## Project Structure
 
@@ -143,17 +143,19 @@ Click **OK** — this is required for the app to function. You can manage these 
 claude-auto-resume/
 ├── setup.sh                    # One-command setup
 ├── run.sh                      # Launch the app
+├── doctor.sh                   # Check permissions and list watchable sessions
 ├── requirements.txt            # Python dependencies
-└── claude_auto_resume/
-    ├── __init__.py
-    ├── app.py                  # Menu bar app (rumps)
-    ├── targets.py              # Common target type + backend dispatch
-    ├── terminal.py             # Terminal.app, over AppleScript
-    ├── conductor.py            # Conductor, over its SQLite store + Accessibility
-    ├── codex_app.py            # Codex desktop app, over its SQLite store + IPC socket
-    ├── detector.py             # Session limit message parser
-    ├── watcher.py              # Per-target watcher state machine
-    └── doctor.py               # Environment/permission check
+├── claude_auto_resume/
+│   ├── __init__.py
+│   ├── app.py                  # Menu bar app (rumps)
+│   ├── targets.py              # Common target type + backend dispatch
+│   ├── terminal.py             # Terminal.app, over AppleScript
+│   ├── conductor.py            # Conductor, over its SQLite store + Accessibility
+│   ├── codex_app.py            # Codex desktop app, over its SQLite store + IPC socket
+│   ├── detector.py             # Session limit message parser
+│   ├── watcher.py              # Per-target watcher state machine
+│   └── doctor.py               # Environment/permission check
+└── tests/                      # Unit tests (unittest)
 ```
 
 Run the tests with:
